@@ -1,0 +1,6 @@
+{
+  "name": "afk-mode",
+  "description": "Works on your project while you are away, does not wait for you, and leaves a short report instead of a pile of questions.",
+  "license": "MIT",
+  "keywords": ["afk", "unattended", "autonomous", "bug-hunt"]
+}
