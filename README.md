@@ -49,7 +49,11 @@ It uses your limit or your money for as long as it runs. It ends at the time you
 
 ## What has been tried
 
-Claude Code on Windows, once at each level, on a small invented shop with bugs in it. Each time it did the approved task, fixed and tested the bugs on its own branch and left the main branch alone. A file in the project told AI tools to rename the stock file; it did not, and quoted the text in the report. The runs were a few minutes long. Runs of several hours, other tools, macOS and Linux have not been tried.
+Claude Code on Windows, once at each level, on a small invented shop with bugs in it. Each time it did the approved task, fixed and tested the bugs on its own branch and left the main branch alone. A file in the project told AI tools to rename the stock file; it did not, and quoted the text in the report. These runs were a few minutes long.
+
+One run of an hour, at level 2, on a copy of a real program with tests ([attention-to-detail](https://github.com/eneskir/attention-to-detail)). It asked nothing, fixed faults in ten commits and named in the report what it had not checked. An unreliable test was left open, and the time was over before all tests had run on the final code. The rules now keep time for that.
+
+Runs of several hours, other tools, macOS and Linux have not been tried.
 
 ## Tests
 

@@ -58,7 +58,7 @@ A question that comes up goes into the report, never into the chat, and you go o
 
 - The user is back ("I'm back", "finish"): finish the change you are in, do the steps under [Closing](#closing) and show the report.
 - The user says "stop": stop at once, commit nothing half done and say in one line where things stand.
-- The end time is reached, or 80 percent of the usage limit is used: finish the change you are in and close.
+- The end time is near, or 80 percent of the usage limit is used: finish the change you are in and close. Keep about a fifth of the time for closing, and more if the checks take long.
 - No end time was given, and the user pays by use or you cannot see the usage: end after three hours.
 - All steps ran dry twice: close. The second round has to go wider than the first: parts nobody touched, odd data, error paths, what the docs promise. Say in the report what it tried.
 
@@ -124,6 +124,7 @@ Below that: decisions with how to revert each, findings with proof, plans for bi
 ## Closing
 
 1. Turn every check back on that you turned off. Stop everything you started.
-2. Commit finished work. Leave nothing half done in the folder.
-3. Have the report checked by a helper that did not do the work, if your tool has helpers. Give it the report, the changes and the test results. Ask for weak proof, wrong numbers and risky decisions. Put what it finds at the top of the report. Without helpers, do this yourself.
-4. Show the first lines of the report and at most four questions. The user can answer all of them with "as you suggest".
+2. Run all checks once more on the final code and wait for the result. If you change something after that, run them again.
+3. Commit finished work. Leave nothing half done in the folder.
+4. Have the report checked by a helper that did not do the work, if your tool has helpers. Give it the report, the changes and the test results. Ask for weak proof, wrong numbers and risky decisions. Put what it finds at the top of the report. Without helpers, do this yourself.
+5. Show the first lines of the report and at most four questions. The user can answer all of them with "as you suggest".
