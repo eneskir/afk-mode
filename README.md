@@ -20,7 +20,7 @@ In Claude Code, type these two lines:
 Or copy it into your skills folder:
 
 ```
-git clone https://github.com/eneskir/afk-mode ~/.claude/skills/afk-mode
+git clone https://github.com/eneskir/afk-mode "$HOME/.claude/skills/afk-mode"
 ```
 
 Another tool: clone it anywhere and tell the tool to read its `SKILL.md` when you say "afk mode".
