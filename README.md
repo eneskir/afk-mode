@@ -1,6 +1,6 @@
 # afk-mode
 
-> **This skill has moved.** It lives with all the others in [one repository](https://github.com/eneskir/one-braincell-addons/tree/main/skills/afk-mode) and is kept up to date there.
+> **This skill has moved.** It lives with all the others in [Trust Issues](https://github.com/eneskir/trust-issues/tree/main/skills/afk-mode) and is kept up to date there.
 
 Say "afk mode" to your AI coding tool and walk away. It does not stop to ask whether it should go on. It works through your list, looks for bugs, fixes them and proves each fix. When you come back, you find a report that begins with eight lines and at most four questions. You can answer all of them with "as you suggest".
 
